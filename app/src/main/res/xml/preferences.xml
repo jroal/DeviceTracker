@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/PrefsCatGen">
+        <CheckBoxPreference
+            android:defaultValue="true"
+            android:key="bootstart"
+            android:summaryOff="@string/PrefsBootstartOFF"
+            android:summaryOn="@string/PrefsBootstartON"
+            android:title="@string/PrefsBootstart" />
+        <CheckBoxPreference
+            android:defaultValue="true"
+            android:key="toasts"
+            android:summaryOff="@string/PrefsToastsOFF"
+            android:summaryOn="@string/PrefsToastsON"
+            android:title="@string/PrefsToasts" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/PrefsCatGPS">
+        <ListPreference
+            android:defaultValue="15000"
+            android:entries="@array/gpsTimeout"
+            android:entryValues="@array/gpsTimeout_items"
+            android:key="gpsTime"
+            android:summary="@string/PrefsGPSTimeout"
+            android:title="@string/PrefsGPSTimeoutTitle" />
+        <ListPreference
+            android:defaultValue="10"
+            android:entries="@array/gpsDistance"
+            android:entryValues="@array/gpsDistance_items"
+            android:key="gpsDistance"
+            android:summary="@string/PrefsGPSInaccuracy"
+            android:title="@string/PrefsGPSInaccuracyTitle" />
+        <CheckBoxPreference
+            android:defaultValue="false"
+            android:key="usePassive"
+            android:summaryOff="@string/usePassiveOff"
+            android:summaryOn="@string/usePassiveOn"
+            android:title="@string/usePassiveTitle" />
+        <CheckBoxPreference
+            android:defaultValue="true"
+            android:key="useNetwork"
+            android:summaryOff="@string/useNetworkOFF"
+            android:summaryOn="@string/useNetworkON"
+            android:title="@string/useNetworkTitle" />
+        <CheckBoxPreference
+            android:defaultValue="true"
+            android:key="useLocalStorage"
+            android:summaryOff="@string/PrefsUseLocalStorageOFF"
+            android:summaryOn="@string/PrefsUseLocatStorageON"
+            android:title="@string/PrefsUseLocalStorage" />
+    </PreferenceCategory>
+</PreferenceScreen>
