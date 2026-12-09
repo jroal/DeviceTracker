@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Device Tracker</string>
+    <string-array name="gpsDistance">
+        <item>2m (6ft)</item>
+        <item>5m (15ft)</item>
+        <item>10m (30ft)</item>
+        <item>15m (45ft)</item>
+        <item>20m (60ft)</item>
+        <item>30m (90ft)</item>
+    </string-array>
+    <string-array name="gpsTimeout">
+        <item>Disable GPS Listener</item>
+        <item>5 seconds</item>
+        <item>10 seconds</item>
+        <item>15 seconds</item>
+        <item>20 seconds</item>
+        <item>30 seconds</item>
+        <item>45 seconds</item>
+    </string-array>
+    <string-array name="gpsTimeout_items">
+        <item>0</item>
+        <item>5000</item>
+        <item>10000</item>
+        <item>15000</item>
+        <item>20000</item>
+        <item>30000</item>
+        <item>45000</item>
+    </string-array>
+    <string-array name="gpsDistance_items">
+        <item>2</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>30</item>
+    </string-array>
+    <string name="ListName">Bluetooth Devices</string>
+    <string name="GetLocButtonString">Stored Location</string>
+    <string name="StartService">Start Service</string>
+    <string name="StopService">Stop Service</string>
+    <string name="FindDevices">Load Devices</string>
+    <string name="MediaVolume">Media Volume</string>
+    <string name="ServiceStarted">Device Tracker Service Started</string>
+    <string name="ServiceStopped">Device Tracker Service Stopped</string>
+    <string name="ExportDB">Export Database to Storage</string>
+    <string name="ExportXML">Export Database as XML</string>
+    <string name="ImportDB">Import Database from Storage</string>
+    <string name="ExportLocation">Export Last Location Data</string>
+    <string name="PrefsNotifySummaryON">The service will start as a foreground task with an icon on the notification bar.</string>
+    <string name="PrefsNotifySummaryOFF">The service will start but it will be a background task with no icon on the notification bar.</string>
+    <string name="PrefsNotify">Notify in Foreground?</string>
+    <string name="PrefsGPSTimeoutTitle">GPS Listener Timeout</string>
+    <string name="PrefsGPSTimeout">The maximum time the GPS listener will be allowed to run looking for a better GPS location after bluetooth disconnect.</string>
+    <string name="PrefsGPSInaccuracyTitle">GPS Max Inaccuracy</string>
+    <string name="PrefsGPSInaccuracy">GPS maximum inaccuracy in meters before listener will stop looking for a better value.</string>
+    <string name="PrefsCatGPS">Location Capture Settings</string>
+    <string name="PrefsCatGen">General Settings</string>
+    <string name="PrefsBootstart">Start at Boot?</string>
+    <string name="PrefsBootstartON">The service will start at boot.</string>
+    <string name="PrefsBootstartOFF">The service will not start at boot.</string>
+    <string name="PrefsToasts">Show Pop-ups?</string>
+    <string name="PrefsToastsON">Pop-up messages are shown when the service starts or stops.</string>
+    <string name="PrefsToastsOFF">Pop-up messages are not shown when the service starts or stops.</string>
+    <string name="PrefsToastsSummary">Should the pop-up messages show when the service has started or stopped?</string>
+    <string name="MenuExit">Exit</string>
+    <string name="MenumanageData">Manage Data</string>
+    <string name="MenuDeleteData">Delete All Data</string>
+    <string name="MenuPrefs">Preferences</string>
+    <string name="MenuHelp">Help</string>
+    <string name="DeleteDataMsg">Do you really want to delete all device data from Device Tracker?</string>
+    <string name="Yes">Yes</string>
+    <string name="No">No</string>
+    <string name="OK">OK</string>
+    <string name="Delete">Delete</string>
+    <string name="Edit">Edit</string>
+    <string name="NoData">No Data</string>
+    <string name="ServRunning">Device Tracker Service Running</string>
+    <string name="ImportCompletedText">Import Successful</string>
+    <string name="NobtSupport">Your device does not appear to support bluetooth.</string>
+    <string name="btEnableFail">Failed to enable bluetooth</string>
+    <string name="usePassiveOff">Do not use passive location listener</string>
+    <string name="usePassiveOn">Also use passive location listener</string>
+    <string name="usePassiveTitle">Use Passive Locations?</string>
+    <string name="useNetworkTitle">Use Network Locations</string>
+    <string name="useNetworkON">Also use network location listener</string>
+    <string name="useNetworkOFF">Do not use network location listener</string>
+    <string name="LocationString">Location</string>
+    <string name="btNotOn">Device information is not available</string>
+    <string name="deviceName">Enter a name for this device</string>
+    <string name="getLoc">Capture location on disconnect?</string>
+    <string name="setVol">Set media volume on connect?</string>
+    <string name="connectBT">Also connect to bluetooth device</string>
+    <string name="startApp">Start app on connect</string>
+    <string name="wifiDisconnect">Disconnect WIFI when bluetooth connects?</string>
+    <string name="save">Save</string>
+    <string name="PrefsUseLocatStorageON">Use device file storage</string>
+    <string name="PrefsUseLocalStorageOFF">Use SD Card file storage</string>
+    <string name="PrefsUseLocalStorage">Use Local File Storage?</string>
+    <string name="connectedTo">Connected to</string>
+    <string name="needStorage">External storage not available</string>
+    <string name="askStorage">The app needs storage access to save location logs and backup data.</string>
+    <string name="askLocation">The app needs access to location data to store location when device disconnects.</string>
+    <string name="askNotification">Notification permission is needed to show service status and controls.</string>
+    <string name="askSetPerm">Set Permission</string>
+    <string name="pushBtNamesButtonText">Push BT Names to Android</string>
+    <string name="background_channel_name">Device Tracker Background</string>
+    <string name="background_channel_description">Background</string>
+
+    <string name="title_activity_location_viewer">Location Viewer</string>
+    <string name="title_activity_loc_viewer">Location Viewer</string>
+    <string name="foreground_channel_name">Device Tracker Foreground</string>
+    <string name="foreground_channel_description">Foreground</string>
+    <string name="storeloc_channel_name">Device Tracker Storing Location</string>
+    <string name="storeloc_channel_desc">Location Storage</string>
+    <string name="storing_location">Storing Location</string>
+    <string name="appwidget_text">EXAMPLE</string>
+    <string name="configure">Configure</string>
+    <string name="add_widget">Add widget</string>
+    <string name="BuilderTitle">Bluetooth Device</string>
+    <string name="ButtonString">Connect</string>
+    <string name="Connecting">Connecting</string>
+    <string name="Disconnecting">Disconnecting</string>
+    <string name="InvalidDevice">Invalid Device</string>
+    <string name="NullDevice">Null Device</string>
+    <string name="askBluetooth">Bluetooth permission needed</string>
+
+    <string-array name="PrefsNotifyOptions">
+        <item>The service will start as a foreground task with an icon on the notification bar.</item>
+        <item>The icon will only be shown when devices are connected</item>
+        <item>The service will start but it will be a background task with no icon on the notification bar.</item>
+    </string-array>
+    <string-array name="PrefsNotifyItems">
+        <item>always</item>
+        <item>connected_only</item>
+        <item>never</item>
+    </string-array>
+    <string name="PrefsNotifyTitle">Use Notification Icon?</string>
+    <string name="PrefsNotificationSummary">Notification Visibility</string>
+    <string name="silentMode">Enable silent mode while connected?</string>
+    <string name="PrefsGTalk">Enable text-to-speech notifications?</string>
+    <string name="SMSDelayText">Text-to-speech delay</string>
+    <string name="SMS_Stream_desc">Audio stream for notifications</string>
+    <string name="SMSMusicStream">Music</string>
+    <string name="SMSVoiceStream">Voice call</string>
+    <string name="SMSAlarmStream">Alarm</string>
+    <string name="Editsetpv">Set in-call volume on connect?</string>
+    <string name="EditPhoneVolume">In-call volume</string>
+    <string name="PrefsOtherConnectedIcon">Device icon</string>
+</resources>

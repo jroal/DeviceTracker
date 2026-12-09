@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/display_loc"
+        android:title="@string/GetLocButtonString"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/Manage_data"
+        android:title="@string/MenumanageData"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/pmenu"
+        android:title="@string/MenuPrefs"
+        app:showAsAction="never" />
+</menu>

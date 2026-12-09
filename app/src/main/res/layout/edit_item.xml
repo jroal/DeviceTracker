@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollView1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TableLayout
+        android:id="@+id/tableLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/deviceName"
+            android:focusable="true"
+            android:focusableInTouchMode="true" />
+
+        <EditText
+            android:id="@+id/editDesc2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/deviceName"
+            android:importantForAutofill="no" />
+
+        <CheckBox
+            android:id="@+id/checkCaptLoc"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/getLoc" />
+
+        <CheckBox
+            android:id="@+id/checkwifi"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/wifiDisconnect"
+            android:visibility="gone" />
+
+        <CheckBox
+            android:id="@+id/silentBox"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/silentMode"
+            android:visibility="gone" />
+
+        <CheckBox
+            android:id="@+id/enableTTSBox"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/PrefsGTalk"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/textViewTTSDelay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/SMSDelayText"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/LinearLayout1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:focusable="false"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/SMSdelaytextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="5pt"
+                android:layout_weight=".1"
+                android:text="10s"
+                android:textStyle="bold"
+                android:layout_gravity="center_vertical"
+                android:gravity="center_horizontal"/>
+
+            <SeekBar
+                android:id="@+id/SMSdelayseekBar"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="5pt"
+                android:layout_marginEnd="15pt"
+                android:layout_weight=".9"
+                android:focusable="true"
+                android:focusableInTouchMode="true" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textViewStream"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/SMS_Stream_desc"
+            android:visibility="gone" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupStream"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone">
+
+            <RadioButton
+                android:id="@+id/streamradio0"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:checked="true"
+                android:text="@string/SMSMusicStream" />
+
+            <RadioButton
+                android:id="@+id/streamradio1"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/SMSVoiceStream" />
+
+            <RadioButton
+                android:id="@+id/streamradio2"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/SMSAlarmStream" />
+        </RadioGroup>
+
+        <CheckBox
+            android:id="@+id/checkSetpv"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/Editsetpv"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/textViewInCallVol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/EditPhoneVolume"
+            android:visibility="gone" />
+
+        <SeekBar
+            android:id="@+id/seekPhoneVol"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/chooseAppButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/startApp"
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/editApp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:importantForAutofill="no" />
+
+        <CheckBox
+            android:id="@+id/appRestartCheckbox"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:visibility="gone" />
+
+        <CheckBox
+            android:id="@+id/appKillCheckbox"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:visibility="gone" />
+
+        <CheckBox
+            android:id="@+id/checkBoxSleep"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:visibility="gone" />
+
+        <CheckBox
+            android:id="@+id/checkBoxLaunchCar"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/chooseBTbutton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/connectBT"
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/editBtConnect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/PrefsOtherConnectedIcon" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/iconradio0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:drawableEnd="@drawable/car2" />
+
+            <RadioButton
+                android:id="@+id/iconradio1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableEnd="@drawable/headset" />
+
+            <RadioButton
+                android:id="@+id/iconradio2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableEnd="@drawable/jack" />
+
+            <RadioButton
+                android:id="@+id/iconradio3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableEnd="@drawable/usb" />
+
+            <RadioButton
+                android:id="@+id/iconradio4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableEnd="@drawable/icon5" />
+        </RadioGroup>
+
+        <LinearLayout
+            android:id="@+id/linearLayout2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/EditDevCancelbutton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@android:string/cancel" />
+
+            <Button
+                android:id="@+id/EditDevSavebutton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/save" />
+        </LinearLayout>
+    </TableLayout>
+</ScrollView>
