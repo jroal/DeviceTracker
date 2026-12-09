@@ -336,7 +336,12 @@ public class btDevice {
     }
 
     public void setBluetoothDevice(BluetoothDevice btd, String name, int vol) {
-        String deviceName = btd.getName();
+        String deviceName;
+        try {
+            deviceName = btd.getName();
+        } catch (SecurityException e) {
+            deviceName = null;
+        }
         if (deviceName == null || deviceName.trim().isEmpty()) {
             deviceName = btd.getAddress();
         }

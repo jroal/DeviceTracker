@@ -1,5 +1,6 @@
 package bt.device.tracker;
 
+import android.Manifest;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.app.PendingIntent;
@@ -7,15 +8,18 @@ import android.appwidget.AppWidgetManager;
 import android.bluetooth.BluetoothAdapter;
 import android.bluetooth.BluetoothDevice;
 import android.content.Context;
-import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.content.pm.PackageManager;
+import android.os.Build;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
 import android.widget.EditText;
 import android.widget.RemoteViews;
 import android.widget.Toast;
+
+import androidx.core.content.ContextCompat;
 
 import java.lang.reflect.Method;
 import java.util.Set;
@@ -117,27 +121,41 @@ public class ConnectWidgetConfigureActivity extends Activity {
         int i = 0;
         BluetoothAdapter mBTA = BluetoothAdapter.getDefaultAdapter();
 
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+                && ContextCompat.checkSelfPermission(this, Manifest.permission.BLUETOOTH_CONNECT)
+                != PackageManager.PERMISSION_GRANTED) {
+            Toast.makeText(this, R.string.askBluetooth, Toast.LENGTH_LONG).show();
+            finish();
+            return;
+        }
+
         if (mBTA != null) {
-            Set<BluetoothDevice> pairedDevices = mBTA.getBondedDevices();
-            if (!pairedDevices.isEmpty()) {
-                for (BluetoothDevice device : pairedDevices) {
-                    String name = device.getName();
+            try {
+                Set<BluetoothDevice> pairedDevices = mBTA.getBondedDevices();
+                if (!pairedDevices.isEmpty()) {
+                    for (BluetoothDevice device : pairedDevices) {
+                        String name = device.getName();
 
-                    try {
-                        Method m = device.getClass().getMethod("getAliasName");
-                        Object res = m.invoke(device);
-                        if (res != null)
-                            name = res.toString();
-                    } catch (Exception ignored) {}
+                        try {
+                            Method m = device.getClass().getMethod("getAliasName");
+                            Object res = m.invoke(device);
+                            if (res != null)
+                                name = res.toString();
+                        } catch (Exception ignored) {}
 
-                    if (name == null)
-                        name = device.getName();
-                    temp[i][0] = name;
-                    temp[i][1] = device.getAddress();
-                    if (i > 48)
-                        break;
-                    i++;
+                        if (name == null)
+                            name = device.getName();
+                        temp[i][0] = name;
+                        temp[i][1] = device.getAddress();
+                        if (i > 48)
+                            break;
+                        i++;
+                    }
                 }
+            } catch (SecurityException e) {
+                Toast.makeText(this, R.string.askBluetooth, Toast.LENGTH_LONG).show();
+                finish();
+                return;
             }
         }
 
