@@ -73,3 +73,4 @@ To avoid draining your battery, Device Tracker uses a bounded GPS capture approa
 * **Storage:** All captured location records are saved locally on the device.
 * **Network:** No location data is transmitted to any external server by Device Tracker.
 * **Source Code:** Open-source at [https://github.com/jroal/DeviceTracker](https://github.com/jroal/DeviceTracker).
+* 
